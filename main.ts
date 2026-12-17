@@ -4,8 +4,10 @@
 import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
+// Final after 320-concept screen + 50 check rounds: the apology beat turns
+// three pillow actions into a whole relationship cycle. 99/140 characters.
 const text =
-  "Midnight. You punch me flat, fluff me up, then drool on me. Pick a love language.";
+  "Midnight. You punched me flat, fluffed me up, apologized, then drooled on me. Pick a love language.";
 
 const outputDir = process.env.MAKEFUN_OUTPUT_DIR ?? "/output";
 mkdirSync(outputDir, { recursive: true });
